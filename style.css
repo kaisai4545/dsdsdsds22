@@ -1,0 +1,123 @@
+/* modified_login_site (2).zip/modified_login_site/style.css */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; }
+body {
+  /* Instagramのフォントに近いもの、背景色を白 */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #ffffff;
+  color: #262626; 
+  display: flex; 
+  flex-direction: column;
+  align-items: center; /* 水平方向中央寄せ */
+  min-height: 100vh;
+}
+
+.container {
+  /* フォーム部分のコンテナ。中央寄せと幅を制御 */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 40px; 
+  max-width: 350px; 
+  width: 100%;
+}
+
+/* 🌟 上部の「日本語」テキスト 🌟 */
+.language-selector {
+  font-size: 12px; /* さらに小さく */
+  color: #8e8e8e;
+  margin-top: 15px; 
+  position: absolute; 
+  top: 0; 
+  width: 100%;
+  text-align: center;
+  padding-top: 10px;
+}
+
+/* 🌟 ロゴのサイズと配置を右側の画像に合わせる 🌟 */
+.top-space { height: 0; } 
+.logo { 
+  width: 100px; /* ロゴの幅を小さく */
+  margin-top: 80px; /* 上からの余白を大きく */
+  margin-bottom: 30px; 
+}
+
+/* フォームと入力欄の間隔を調整 */
+.form {
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.input {
+  width: 100%;
+  height: 40px; /* 高さを小さく */
+  padding: 0 10px; 
+  margin: 4px 0; /* マージンを小さく */
+  border-radius: 3px; 
+  border: 1px solid #dbdbdb; 
+  font-size: 14px; /* フォントサイズを調整 */
+  outline: none;
+  background: #fafafa; 
+}
+.input:focus {
+  border-color: #a8a8a8; 
+  box-shadow: none; 
+}
+
+/* ログインボタンの調整 */
+.btn-primary {
+  width: 100%;
+  max-width: 360px;
+  background: #0095f6; 
+  color: white;
+  margin-top: 8px; 
+  height: 40px; 
+  border-radius: 8px; /* 角丸を少し大きく */
+  font-weight: bold;
+}
+
+/* パスワードを忘れた場合のリンク */
+.helper {
+  margin-top: 16px; 
+  font-size: 13px; /* フォントサイズを調整 */
+  color: #00376b; 
+  font-weight: 500;
+}
+.helper a {
+  color: #00376b;
+  text-decoration: none;
+}
+
+/* アカウント作成ボタンの調整 */
+.create-box {
+  width: 100%;
+  max-width: 420px;
+  margin-top: 50px; /* ログインフォームとの間隔を大きく */
+  display: flex;
+  justify-content: center;
+}
+.btn-outline {
+  width: 100%;
+  max-width: 420px;
+  height: 44px; /* 高さを調整 */
+  background: transparent;
+  border: 1px solid #dbdbdb; /* 枠線のみ */
+  color: #0095f6;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* 🌟 フッターの調整 (「Meta」のみ表示させる) 🌟 */
+.footer {
+  margin-top: auto; 
+  padding-bottom: 40px; /* 下部からの距離を離す */
+  color: #8e8e8e;
+  font-size: 12px;
+}
+.brand {
+  font-weight: 500; /* 太さを標準に戻す */
+}
